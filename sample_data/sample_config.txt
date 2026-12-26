@@ -1,0 +1,4 @@
+# Fictional example configuration - none of these values are real.
+API_KEY="example-secret-value-123456"
+PASSWORD="example-password"
+DB_CONNECTION=postgres://demo_user:demo_pass@localhost:5432/demo_db

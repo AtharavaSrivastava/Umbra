@@ -1,0 +1,97 @@
+Screen {
+    align: center middle;
+}
+
+#menu {
+    width: 70;
+    height: auto;
+    align: center middle;
+    padding: 1 2;
+}
+
+#banner {
+    text-align: center;
+    color: $primary;
+    margin-bottom: 1;
+}
+
+#mode-indicator {
+    text-align: center;
+    color: $success;
+    text-style: bold;
+}
+
+#mode-detail {
+    text-align: center;
+    color: $text-muted;
+    margin-bottom: 1;
+}
+
+#menu-buttons {
+    align: center middle;
+    height: auto;
+    margin-top: 1;
+}
+
+#menu-buttons Button {
+    margin: 0 1;
+}
+
+#text-screen, #file-screen, #findings-screen, #error-screen {
+    width: 90%;
+    height: 90%;
+    padding: 1 2;
+}
+
+#text-input {
+    height: 10;
+    border: solid $primary;
+}
+
+#status, #progress {
+    height: auto;
+    margin-top: 1;
+    color: $warning;
+}
+
+#progress-box {
+    height: auto;
+    max-height: 10;
+}
+
+#text-buttons, #file-buttons, #findings-buttons {
+    align: center middle;
+    height: auto;
+    margin-top: 1;
+}
+
+#text-buttons Button, #file-buttons Button, #findings-buttons Button {
+    margin: 0 1;
+}
+
+#findings-summary {
+    margin-bottom: 1;
+    color: $text;
+}
+
+#findings-table {
+    height: 1fr;
+}
+
+#text-box {
+    height: 1fr;
+    border: solid $primary;
+}
+
+#extracted-text {
+    padding: 1;
+}
+
+#error-title {
+    color: $error;
+    text-style: bold;
+}
+
+#error-message {
+    margin: 1 0;
+}

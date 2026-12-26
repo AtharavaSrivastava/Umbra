@@ -1,0 +1,10 @@
+{
+  "user": {"name": "Rahul Sharma", "city": "Chennai", "email": "rahul.sharma@example.com"},
+  "phone": 9876543210,
+  "server": "192.168.1.10",
+  "config": {
+    "API_KEY": "example-secret-value-123456",
+    "PASSWORD": "example-password",
+    "DB_CONNECTION": "postgres://demo_user:demo_pass@localhost:5432/demo_db"
+  }
+}
